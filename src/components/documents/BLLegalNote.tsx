@@ -5,12 +5,12 @@ export default function BLLegalNote() {
             {/* Logo + Company Name */}
             <div className="flex items-center gap-4 mb-2">
                 <img
-                    src="/kohesar_logo.png"
-                    alt="Kohesar Logistics (Private Limited)"
+                    src="/Swift Logix_logo.png"
+                    alt="Swift Logix Logistics (Private Limited)"
                     className="h-8 w-auto object-contain"
                 />
                 <div className="font-bold uppercase text-[10px] tracking-wide">
-                    KOHESAR LOGISTICS (PRIVATE LIMITED)
+                    Swift Logix LOGISTICS (PRIVATE LIMITED)
                 </div>
             </div>
 

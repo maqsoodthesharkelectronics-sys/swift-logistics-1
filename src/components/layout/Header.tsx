@@ -108,7 +108,7 @@ export function Header({ title, subtitle, mobileTrigger }: HeaderProps) {
         {/* User Menu */}
         <DropdownMenu>
           <DropdownMenuTrigger asChild>
-            <Button variant="ghost" className="relative h-9 w-9 rounded-full ring-2 ring-transparent hover:ring-primary/20 transition-all">
+            <Button variant="ghost" className="relative h-9 w-9 rounded-full ring-2 ring-transparent hover:ring-accent/40 transition-all">
               <div className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-primary to-blue-600 text-primary-foreground shadow-sm">
                 <User className="h-4 w-4" />
               </div>
@@ -119,7 +119,7 @@ export function Header({ title, subtitle, mobileTrigger }: HeaderProps) {
               <div className="flex flex-col space-y-1">
                 <p className="text-sm font-medium leading-none">{user?.fullName || 'Guest User'}</p>
                 <p className="text-xs leading-none text-muted-foreground">
-                  {user?.email || 'guest@kohesar.com'}
+                  {user?.email || 'guest@swiftlogix.com'}
                 </p>
               </div>
             </DropdownMenuLabel>
@@ -128,7 +128,7 @@ export function Header({ title, subtitle, mobileTrigger }: HeaderProps) {
             <DropdownMenuItem>Billing</DropdownMenuItem>
             <DropdownMenuItem>Settings</DropdownMenuItem>
             <DropdownMenuSeparator />
-            <DropdownMenuItem 
+            <DropdownMenuItem
               className="text-destructive focus:text-destructive cursor-pointer"
               onClick={handleLogout}
             >

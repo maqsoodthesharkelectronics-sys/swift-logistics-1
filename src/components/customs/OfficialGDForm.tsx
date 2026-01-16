@@ -469,9 +469,9 @@ const OfficialGDForm = ({ initialData, onSaveSuccess }: OfficialGDFormProps) => 
                 {/* Logo Section - Visible in Print & View */}
                 {/* Logo Section - Visible in Print & View */}
                 <div className="flex flex-row items-center justify-start mb-4 pt-2 gap-4">
-                    <img src="/kohesar_logo.png" alt="Kohesar Logistics" className="h-20 object-contain" />
+                    <img src="/Swift Logix_logo.png" alt="Swift Logix Logistics" className="h-20 object-contain" />
                     <div className="flex flex-col items-start">
-                        <h2 className="text-xl font-bold text-black uppercase tracking-wider">Kohesar Logistics (Private) Limited</h2>
+                        <h2 className="text-xl font-bold text-black uppercase tracking-wider">Swift Logix Logistics (Private) Limited</h2>
                         <p className="text-[10px] italic text-gray-600 tracking-widest">KEEP THE LORD ON THE ROAD</p>
                     </div>
                 </div>

@@ -18,7 +18,7 @@ export default function Login({ isCarrier = false }: { isCarrier?: boolean }) {
     const location = useLocation();
     const queryParams = new URLSearchParams(location.search);
     const redirectParam = queryParams.get('redirect');
-    
+
     // Default redirects: /carrier/manifests for carrier login, / for others
     const defaultRedirect = isCarrier ? '/carrier/manifests' : '/';
     const from = (location.state as any)?.from?.pathname || redirectParam || defaultRedirect;
@@ -67,11 +67,11 @@ export default function Login({ isCarrier = false }: { isCarrier?: boolean }) {
                 {/* Logo Section */}
                 <div className="flex flex-col items-center space-y-2">
                     <div className="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
-                        <img src="/kohesar_logo.png" alt="Kohesar Logistics" className="h-12 w-auto" />
+                        <img src="/logo.png" alt="Swift Logix Logistics" className="h-12 w-auto" />
                     </div>
                     <div className="text-center">
                         <h1 className="text-2xl font-bold tracking-tight text-gray-950 dark:text-white">
-                            {isCarrier ? "Carrier Portal" : "Logistics Management System"}
+                            {isCarrier ? "Carrier Portal" : "Swift Logix Logistics"}
                         </h1>
                         <p className="text-sm font-medium text-gray-600 dark:text-gray-300">
                             {isCarrier ? "Authorized Carrier Access" : "Secure Enterprise Access"}
@@ -79,7 +79,7 @@ export default function Login({ isCarrier = false }: { isCarrier?: boolean }) {
                     </div>
                 </div>
 
-                <Card className="border-t-4 border-t-primary shadow-xl">
+                <Card className="border-t-4 border-t-accent shadow-2xl bg-white/80 backdrop-blur-md">
                     <CardHeader className="space-y-1">
                         <CardTitle className="text-2xl text-gray-900 dark:text-white">
                             {isCarrier ? "Carrier Login" : "Sign In"}
@@ -177,7 +177,7 @@ export default function Login({ isCarrier = false }: { isCarrier?: boolean }) {
                 </Card>
 
                 <div className="text-center text-xs text-gray-600 dark:text-gray-400 font-medium">
-                    <p>© 2025 Kohesar Logistics. All rights reserved.</p>
+                    <p>© 2025 Swift Logix Logistics. All rights reserved.</p>
                     <div className="flex justify-center gap-4 mt-2">
                         <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
                         <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>

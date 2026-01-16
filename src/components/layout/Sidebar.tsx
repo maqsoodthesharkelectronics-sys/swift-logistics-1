@@ -298,7 +298,7 @@ const MobileNavFooter = () => (
         <Building2 className="h-5 w-5" />
       </div>
       <div className="flex-1 truncate">
-        <p className="text-sm font-bold text-sidebar-foreground">Kohesar Logistics Private Limited</p>
+        <p className="text-sm font-bold text-sidebar-foreground">Swift Logix Logistics</p>
         <p className="text-xs text-sidebar-foreground/60 font-mono">NTN: 8968606-4</p>
       </div>
     </div>
@@ -371,9 +371,9 @@ export function SidebarContent() {
       {/* Logo Area */}
       <div className="flex h-32 shrink-0 items-center justify-center border-b border-sidebar-border px-2 bg-white shadow-sm z-10 overflow-hidden">
         <img
-          src="/kohesar_logo.png"
-          alt="Kohesar Logistics"
-          className="h-full w-full object-contain p-1 transform transition-transform hover:scale-105"
+          src="/logo.png"
+          alt="Swift Logix Logistics"
+          className="h-full w-full object-contain p-2 transform transition-all duration-500 hover:scale-110 drop-shadow-md"
         />
       </div>
 

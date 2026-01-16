@@ -12,7 +12,7 @@ import { CheckCircle, AlertTriangle, AlertCircle, Info, Truck, Package, Anchor }
 
 const DesignSystem = () => {
     return (
-        <MainLayout title="Kohesar Design System" subtitle="Official UI/UX Guidelines & Component Library">
+        <MainLayout title="Swift Logix Design System" subtitle="Official UI/UX Guidelines & Component Library">
             <div className="space-y-12 pb-20 animate-slide-up">
 
                 {/* 1. Brand Guidelines & Colors */}
@@ -20,7 +20,7 @@ const DesignSystem = () => {
                     <div>
                         <h2 className="text-2xl font-bold tracking-tight mb-2">1. Brand Identity & Colors</h2>
                         <p className="text-muted-foreground">
-                            Primary brand colors for Kohesar Logistics. These tokens should be used consistently across the platform.
+                            Primary brand colors for Swift Logix Logistics. These tokens should be used consistently across the platform.
                         </p>
                     </div>
 
@@ -124,7 +124,7 @@ const DesignSystem = () => {
                             <CardContent className="space-y-4">
                                 <div className="grid w-full max-w-sm items-center gap-1.5">
                                     <Label htmlFor="email">Email Address</Label>
-                                    <Input type="email" id="email" placeholder="user@kohesar.com" />
+                                    <Input type="email" id="email" placeholder="user@Swift Logix.com" />
                                 </div>
                                 <div className="flex items-center space-x-2">
                                     <Checkbox id="terms" />

@@ -143,9 +143,9 @@ export default function Expenses() {
                 {/* Print Header - Only visible when printing */}
                 <div className="hidden print:flex flex-col items-center justify-center mb-8 border-b pb-4">
                     <div className="flex items-center gap-4 mb-2">
-                        <img src="/kohesar_logo.png" alt="Kohesar Logistics" className="h-16 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = 'none')} />
+                        <img src="/Swift Logix_logo.png" alt="Swift Logix Logistics" className="h-16 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = 'none')} />
                         <div className="text-center">
-                            <h1 className="text-2xl font-bold text-black uppercase tracking-wide">KOHESAR LOGISTICS (PVT) LTD</h1>
+                            <h1 className="text-2xl font-bold text-black uppercase tracking-wide">Swift Logix LOGISTICS (PVT) LTD</h1>
                             <p className="text-sm text-gray-600">KEEP THE LORD ON THE ROAD</p>
                         </div>
                     </div>

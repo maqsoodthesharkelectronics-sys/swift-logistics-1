@@ -104,7 +104,7 @@ const PayrollManagement = () => {
     useEffect(() => {
         const loadLogo = async () => {
             try {
-                const response = await fetch('/kohesar_logo.png');
+                const response = await fetch('/Swift Logix_logo.png');
                 const blob = await response.blob();
                 const reader = new FileReader();
                 reader.onload = () => setLogoBase64(reader.result as string);
@@ -220,7 +220,7 @@ const PayrollManagement = () => {
     const handleExportExcel = () => {
         if (!activeBatch) return;
         const headerRows = [
-            ["Kohesar Logistics (Private Limited)"],
+            ["Swift Logix Logistics (Private Limited)"],
             [`Payroll Sheet for ${activeBatch.month} ${activeBatch.year}`],
             [`Generated on: ${new Date().toLocaleDateString()}`],
             []
@@ -244,14 +244,14 @@ const PayrollManagement = () => {
         if (logoBase64) {
             doc.addImage(logoBase64, 'PNG', 14, 10, 25, 25);
             doc.setFontSize(18);
-            doc.text("Kohesar Logistics (Private Limited)", 45, 20);
+            doc.text("Swift Logix Logistics (Private Limited)", 45, 20);
             doc.setFontSize(12);
             doc.text(title, 45, 30);
             doc.setFontSize(10);
             doc.text(`Generated on: ${new Date().toLocaleDateString()}`, 45, 36);
         } else {
             doc.setFontSize(18);
-            doc.text("Kohesar Logistics (Private Limited)", 14, 20);
+            doc.text("Swift Logix Logistics (Private Limited)", 14, 20);
             doc.setFontSize(12);
             doc.text(title, 14, 30);
         }
@@ -443,8 +443,8 @@ const PayrollManagement = () => {
 
             {/* Print Header */}
             <div className="hidden print:flex mb-6 border-b pb-4 gap-4 items-center">
-                <img src="/kohesar_logo.png" className="h-16 w-auto" />
-                <div><h1 className="text-xl font-bold">Kohesar Logistics</h1><p>Payroll Sheet {activeBatch.month} {activeBatch.year}</p></div>
+                <img src="/Swift Logix_logo.png" className="h-16 w-auto" />
+                <div><h1 className="text-xl font-bold">Swift Logix Logistics</h1><p>Payroll Sheet {activeBatch.month} {activeBatch.year}</p></div>
             </div>
 
             {/* Main Table */}

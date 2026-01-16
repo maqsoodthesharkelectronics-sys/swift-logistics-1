@@ -38,8 +38,8 @@ export function ShipmentPrintView({ shipment, open, onOpenChange }: ShipmentPrin
                     <div className="flex items-center justify-between mb-12 border-b-2 border-black pb-6">
                         <div className="w-1/4">
                             <img
-                                src="/kohesar_logo.png"
-                                alt="Kohesar Logistics"
+                                src="/Swift Logix_logo.png"
+                                alt="Swift Logix Logistics"
                                 className="h-24 w-auto object-contain"
                             />
                         </div>
@@ -160,7 +160,7 @@ export function ShipmentPrintView({ shipment, open, onOpenChange }: ShipmentPrin
                             <div className="pt-8">
                                 <div className="border-b border-black mb-2"></div>
                                 <p className="text-xs font-bold text-black uppercase tracking-wider">Authorized Signature</p>
-                                <p className="text-[10px] text-gray-500">For Kohesar Logistics (Pvt) Ltd</p>
+                                <p className="text-[10px] text-gray-500">For Swift Logix Logistics (Pvt) Ltd</p>
                             </div>
                         </div>
 

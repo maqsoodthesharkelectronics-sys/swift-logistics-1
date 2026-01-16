@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -7,49 +7,50 @@
 @layer base {
   :root {
     /* 
-      Kohesar Logistics Brand System 
-      Primary Brand Color: Cyan/Teal (Approx #06b6d4) -> HSL 189 94% 43%
-      Secondary Brand Color: Dark Slate / Gunmetal -> HSL 215 28% 17%
+      Swift Logix Logistics Brand System (Premium Dark Theme - Default)
+      Primary: Deep Navy -> HSL 204 100% 14%
+      Accent: Bright Orange -> HSL 25 95% 53%
+      Background: Deep Navy Dark -> HSL 204 100% 5%
     */
 
-    /* Base Colors - HIGH CONTRAST */
-    --background: 210 40% 98%;
-    --foreground: 0 0% 0%;
-    /* Pure Black for crisp text */
+    /* Base Colors - DARK PREMIUM */
+    --background: 204 100% 5%;
+    --foreground: 210 40% 98%;
 
     /* Card & Popover */
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 0%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 0%;
+    --card: 204 100% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 204 100% 8%;
+    --popover-foreground: 210 40% 98%;
 
-    /* Brand Primary - Kohesar Cyan */
-    --primary: 189 94% 43%;
+    /* Brand Primary - Swift Navy */
+    --primary: 204 100% 14%;
     --primary-foreground: 0 0% 100%;
 
     /* Brand Secondary */
-    --secondary: 215 28% 17%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 204 50% 25%;
+    --secondary-foreground: 210 40% 98%;
 
-    /* Muted / Neutral - Darker for visibility */
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215 25% 35%;
-    /* Much darker gray for readability */
+    /* Muted / Neutral */
+    --muted: 204 50% 15%;
+    --muted-foreground: 215 20% 75%;
 
-    /* Accent */
-    --accent: 189 94% 95%;
-    --accent-foreground: 189 94% 30%;
+    /* Accent - Swift Orange */
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --accent-soft: 25 95% 15%;
 
     /* Destructive */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     /* Borders & Inputs */
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 189 94% 43%;
+    --border: 204 50% 15%;
+    --input: 204 50% 15%;
+    --ring: 25 95% 53%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
 
     /* Semantic Colors */
     --success: 142 71% 45%;
@@ -58,62 +59,31 @@
     --warning-foreground: 0 0% 100%;
     --info: 217 91% 60%;
     --info-foreground: 0 0% 100%;
-    --pending: 262 83% 58%;
+    --pending: 204 100% 40%;
     --pending-foreground: 0 0% 100%;
 
-    /* Sidebar Theme - Dark Professional */
-    --sidebar-background: 222 47% 11%;
-    --sidebar-foreground: 0 0% 100%;
-    --sidebar-primary: 189 94% 43%;
+    /* Sidebar Theme - Ultra Dark Professional Navy */
+    --sidebar-background: 204 100% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 25 95% 53%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 217 33% 17%;
-    --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 217 33% 17%;
-    --sidebar-ring: 189 94% 43%;
+    --sidebar-accent: 204 100% 15%;
+    --sidebar-accent-foreground: 25 95% 53%;
+    --sidebar-border: 204 100% 12%;
+    --sidebar-ring: 25 95% 53%;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(189 94% 43%) 0%, hsl(190 100% 35%) 100%);
-    --gradient-dark: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(222 47% 18%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 99%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(204 100% 14%) 0%, hsl(204 100% 20%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25 95% 53%) 0%, hsl(35 95% 53%) 100%);
+    --gradient-dark: linear-gradient(180deg, hsl(204 100% 10%) 0%, hsl(204 100% 6%) 100%);
 
     /* Shadows */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-    --shadow-glow: 0 0 15px hsl(189 94% 43% / 0.4);
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.7);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.8);
+    --shadow-glow: 0 0 20px hsl(25 95% 53% / 0.3);
   }
 
-  .dark {
-    --background: 222 47% 6%;
-    --foreground: 0 0% 100%;
-    /* Pure White */
-
-    --card: 222 47% 10%;
-    --card-foreground: 0 0% 100%;
-    --popover: 222 47% 10%;
-    --popover-foreground: 0 0% 100%;
-
-    --primary: 189 94% 43%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 0 0% 100%;
-
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 85%;
-    /* Much brighter gray */
-
-    --accent: 189 94% 15%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
-    --ring: 189 94% 43%;
-  }
 }
 
 @layer base {
@@ -124,23 +94,35 @@
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-feature-settings: "rlig" 1, "calt" 1;
+    background-image: radial-gradient(at 0% 0%, hsla(204, 100%, 20%, 0.1) 0, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(25, 95%, 40%, 0.05) 0, transparent 50%);
+    background-attachment: fixed;
   }
 
-  /* Typography System */
+  /* Typography System - Plus Jakarta Sans for Headings */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
   h1 {
-    @apply text-3xl font-bold tracking-tight lg:text-4xl;
+    @apply text-3xl font-extrabold tracking-tight lg:text-4xl text-white;
   }
 
   h2 {
-    @apply text-2xl font-bold tracking-tight;
+    @apply text-2xl font-bold tracking-tight text-white;
   }
 
   h3 {
-    @apply text-xl font-semibold tracking-tight;
+    @apply text-xl font-bold tracking-tight text-white;
   }
 
   h4 {
-    @apply text-lg font-semibold tracking-tight;
+    @apply text-lg font-bold tracking-tight text-white;
   }
 
   p {
@@ -154,13 +136,19 @@
 
 @layer components {
 
-  /* Cards */
+  /* Cards - Premium Swift Logix Style */
   .stat-card {
-    @apply relative overflow-hidden rounded-xl border bg-card text-card-foreground shadow-sm transition-all duration-300 hover:shadow-lg hover:-translate-y-1 p-6;
+    @apply relative overflow-hidden rounded-xl border bg-card text-card-foreground shadow-md transition-all duration-300 hover:shadow-lg hover:-translate-y-1 p-6;
+    border-color: hsla(204, 100%, 14%, 0.1);
+  }
+
+  .stat-card::after {
+    content: '';
+    @apply absolute top-0 left-0 w-1 h-full bg-accent;
   }
 
   .glass-card {
-    @apply bg-card/70 backdrop-blur-lg border border-white/20 shadow-xl;
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-xl;
   }
 
   /* Navigation */
@@ -176,33 +164,34 @@
     @apply bg-primary text-primary-foreground shadow-glow;
   }
 
-  /* Tables */
+  /* Tables - Rebranded Header and Modern Look */
   .data-table-container {
-    @apply rounded-md border shadow-sm bg-card;
+    @apply rounded-xl border border-border shadow-md bg-card overflow-hidden;
   }
 
   .data-table {
-    @apply w-full caption-bottom text-sm;
+    @apply w-full caption-bottom text-sm border-collapse;
   }
 
   .data-table thead tr {
-    @apply border-b transition-colors hover:bg-muted/50 data-[state=selected]:bg-muted;
+    @apply bg-sidebar text-white border-b border-white/10;
   }
 
   .data-table th {
-    @apply h-12 px-4 text-left align-middle font-medium text-muted-foreground bg-muted/30;
+    @apply h-11 px-6 text-left align-middle font-semibold text-white uppercase tracking-wider text-[11px];
   }
 
   .data-table td {
-    @apply p-4 align-middle [&:has([role=checkbox])]:pr-0 border-b border-border/50;
+    @apply p-4 px-6 align-middle border-b border-white/5;
   }
 
-  .data-table tr:last-child td {
-    @apply border-b-0;
+  .data-table tbody tr:nth-child(even) {
+    @apply bg-white/5;
   }
 
   .data-table tr:hover {
-    @apply bg-muted/40;
+    background-color: hsl(var(--accent-soft));
+    @apply text-accent-foreground;
   }
 
   /* Utils */
